@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anneler Günü</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffd6e8, #fff1f6, #ffe3ec);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 850px;
+            background-color: white;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(189, 83, 130, 0.25);
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .left {
+            flex: 1;
+            min-width: 280px;
+            background: linear-gradient(160deg, #ff8fb3, #ff5f9e);
+            color: white;
+            padding: 45px 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .heart {
+            font-size: 80px;
+            animation: pulse 1.5s infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.15);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .left h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .left p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .right {
+            flex: 1.3;
+            min-width: 300px;
+            padding: 45px 40px;
+            color: #5c2639;
+        }
+
+        .right h2 {
+            font-size: 32px;
+            color: #d6336c;
+            margin-bottom: 20px;
+        }
+
+        .message {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .quote {
+            background-color: #fff0f6;
+            border-left: 6px solid #ff5f9e;
+            padding: 18px;
+            border-radius: 15px;
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+
+        .flowers {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .flower {
+            background-color: #ffe3ec;
+            color: #c9184a;
+            padding: 10px 16px;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+
+        .button {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #ff5f9e;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #d6336c;
+            transform: translateY(-3px);
+        }
+
+        .signature {
+            margin-top: 25px;
+            font-size: 17px;
+            color: #8a3a57;
+        }
+
+        @media (max-width: 700px) {
+            .left h1 {
+                font-size: 34px;
+            }
+
+            .right h2 {
+                font-size: 28px;
+            }
+
+            .left,
+            .right {
+                padding: 35px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="left">
+            <div class="heart">💖</div>
+            <h1>Anneler Günü Kutlu Olsun</h1>
+            <p>Sevgin, sabrın ve emeğin hayatımızdaki en güzel ışık.</p>
+        </div>
+
+        <div class="right">
+            <h2>Canım Anneme</h2>
+
+            <p class="message">
+                Bugün sadece bir gün değil; senin sevgini, emeğini ve hayatımıza kattığın güzellikleri hatırlama günü.
+                Her zaman yanımda olduğun, beni düşündüğün ve bana güç verdiğin için teşekkür ederim.
+            </p>
+
+            <div class="quote">
+                “Bir annenin sevgisi, insanın kalbinde hiç solmayan en güzel çiçektir.”
+            </div>
+
+            <div class="flowers">
+                <span class="flower">🌸 Sevgi</span>
+                <span class="flower">🌷 Şefkat</span>
+                <span class="flower">🌹 Emek</span>
+                <span class="flower">🌼 Mutluluk</span>
+            </div>
+
+            <a href="#" class="button">Seni Çok Seviyorum</a>
+
+            <p class="signature">
+                Sevgilerle,<br>
+                <strong>Aslı 💕</strong>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
